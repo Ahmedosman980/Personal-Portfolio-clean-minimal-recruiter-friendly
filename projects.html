@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Your Name Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="index.html">Your Name</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="experience.html" class="nav-link">Experience</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="projects" style="padding-top: 100px;">
+            <div class="container">
+                <h1 class="section-title">Featured Projects</h1>
+                <p class="section-subtitle" style="text-align: center; color: var(--text-light); margin-bottom: 3rem;">
+                    A showcase of my best work and technical achievements
+                </p>
+
+                <!-- Project Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Web Apps</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                </div>
+
+                <div class="projects-grid">
+                    <div class="project-card" data-category="web fullstack">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="view-project">
+                                    <i class="fas fa-eye"></i> Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">E-Commerce Platform</h3>
+                                <span class="project-status">Live</span>
+                            </div>
+                            <p class="project-description">
+                                A full-featured e-commerce platform with user authentication, payment processing,
+                                inventory management, and admin dashboard. Implemented real-time order tracking
+                                and recommendation engine.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Stripe API</span>
+                                <span class="tech-tag">Redis</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <i class="fas fa-users"></i>
+                                    <span>10K+ Users</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.8 Rating</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link primary">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i> Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="web mobile">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="view-project">
+                                    <i class="fas fa-eye"></i> Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Task Management App</h3>
+                                <span class="project-status">Live</span>
+                            </div>
+                            <p class="project-description">
+                                A responsive task management application with drag-and-drop functionality,
+                                real-time collaboration, team workspaces, and advanced analytics. Features
+                                include Kanban boards and time tracking.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">Socket.io</span>
+                                <span class="tech-tag">Docker</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <i class="fas fa-users"></i>
+                                    <span>5K+ Teams</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>99.9% Uptime</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link primary">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i> Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="web frontend">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="view-project">
+                                    <i class="fas fa-eye"></i> Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Analytics Dashboard</h3>
+                                <span class="project-status">Live</span>
+                            </div>
+                            <p class="project-description">
+                                An interactive analytics dashboard with real-time data visualization,
+                                customizable widgets, automated reporting, and predictive analytics.
+                                Processes millions of data points daily.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">D3.js</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Flask</span>
+                                <span class="tech-tag">Apache Spark</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <i class="fas fa-database"></i>
+                                    <span>1M+ Records</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    <span>Real-time</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link primary">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i> Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="mobile">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="view-project">
+                                    <i class="fas fa-eye"></i> Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Social Media App</h3>
+                                <span class="project-status">Development</span>
+                            </div>
+                            <p class="project-description">
+                                A modern social media platform with real-time messaging, stories,
+                                live streaming, and advanced privacy features. Built with a focus
+                                on performance and user engagement.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">GraphQL</span>
+                                <span class="tech-tag">AWS</span>
+                                <span class="tech-tag">WebRTC</span>
+                                <span class="tech-tag">ElasticSearch</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>iOS & Android</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-rocket"></i>
+                                    <span>Beta Testing</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i> Coming Soon
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i> Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="web frontend">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="view-project">
+                                    <i class="fas fa-eye"></i> Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Online Learning Platform</h3>
+                                <span class="project-status">Live</span>
+                            </div>
+                            <p class="project-description">
+                                An educational platform with video streaming, interactive quizzes,
+                                progress tracking, and certificate generation. Serves 50,000+ students
+                                worldwide with adaptive learning algorithms.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Prisma</span>
+                                <span class="tech-tag">AWS S3</span>
+                                <span class="tech-tag">CloudFront</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <i class="fas fa-user-graduate"></i>
+                                    <span>50K+ Students</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-book"></i>
+                                    <span>500+ Courses</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link primary">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i> Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="web fullstack">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-blog"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="view-project">
+                                    <i class="fas fa-eye"></i> Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Content Management System</h3>
+                                <span class="project-status">Open Source</span>
+                            </div>
+                            <p class="project-description">
+                                A headless CMS with RESTful API, rich text editor, media management,
+                                role-based permissions, and multi-language support. Used by 1000+ developers.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">JWT</span>
+                                <span class="tech-tag">Sharp</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <i class="fas fa-star"></i>
+                                    <span>2K+ Stars</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-code-branch"></i>
+                                    <span>300+ Forks</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link primary">
+                                    <i class="fas fa-book"></i> Documentation
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i> Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GitHub Contributions Section -->
+                <div class="github-section" style="margin-top: 4rem;">
+                    <h2 style="text-align: center; margin-bottom: 2rem;">Open Source Contributions</h2>
+                    <div class="contrib-grid">
+                        <div class="contrib-card">
+                            <i class="fab fa-github"></i>
+                            <h3>Active Contributor</h3>
+                            <p>Regular contributor to popular open source projects with 500+ contributions</p>
+                            <div class="contrib-stats">
+                                <span><i class="fas fa-code-branch"></i> 100+ Pull Requests</span>
+                                <span><i class="fas fa-issues"></i> 50+ Issues Resolved</span>
+                            </div>
+                        </div>
+                        <div class="contrib-card">
+                            <i class="fas fa-users"></i>
+                            <h3>Community Leader</h3>
+                            <p>Mentor junior developers and maintain several educational repositories</p>
+                            <div class="contrib-stats">
+                                <span><i class="fas fa-book"></i> 10+ Tutorials</span>
+                                <span><i class="fas fa-comments"></i> 1000+ Discussions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projects-cta" style="text-align: center; margin-top: 3rem;">
+                    <a href="https://github.com/yourusername" class="btn btn-primary">
+                        <i class="fab fa-github"></i> View All Projects on GitHub
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary">Start a Project Together</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+            <p>Made with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
